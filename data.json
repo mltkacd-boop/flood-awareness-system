@@ -1,0 +1,138 @@
+{
+  "locations": [
+    {
+      "location": "Delhi",
+      "risk": "High",
+      "zones": ["Yamuna Bank", "Mayur Vihar", "Wazirabad", "Civil Lines"],
+      "lastFlood": "2023"
+    },
+    {
+      "location": "Mumbai",
+      "risk": "High",
+      "zones": ["Kurla", "Sion", "Dharavi", "Andheri East"],
+      "lastFlood": "2024"
+    },
+    {
+      "location": "Chennai",
+      "risk": "High",
+      "zones": ["Velachery", "Tambaram", "Adyar", "Pallikaranai"],
+      "lastFlood": "2023"
+    },
+    {
+      "location": "Kolkata",
+      "risk": "High",
+      "zones": ["Howrah", "Tiljala", "Topsia", "Garden Reach"],
+      "lastFlood": "2022"
+    },
+    {
+      "location": "Hyderabad",
+      "risk": "Medium",
+      "zones": ["Musi River Banks", "Falaknuma", "Santoshnagar"],
+      "lastFlood": "2022"
+    },
+    {
+      "location": "Bengaluru",
+      "risk": "Medium",
+      "zones": ["Bellandur", "Varthur", "Koramangala", "Hebbal"],
+      "lastFlood": "2022"
+    },
+    {
+      "location": "Pune",
+      "risk": "Medium",
+      "zones": ["Mutha River Banks", "Kothrud", "Hadapsar"],
+      "lastFlood": "2021"
+    },
+    {
+      "location": "Ahmedabad",
+      "risk": "Medium",
+      "zones": ["Sabarmati Banks", "Raikhad", "Dariapur"],
+      "lastFlood": "2020"
+    },
+    {
+      "location": "Surat",
+      "risk": "High",
+      "zones": ["Tapi River Banks", "Athwa", "Varachha"],
+      "lastFlood": "2021"
+    },
+    {
+      "location": "Jaipur",
+      "risk": "Low",
+      "zones": ["Dravyavati River Zone", "Mansarovar"],
+      "lastFlood": "2019"
+    },
+    {
+      "location": "Lucknow",
+      "risk": "Medium",
+      "zones": ["Gomti River Banks", "Aliganj", "Indiranagar"],
+      "lastFlood": "2022"
+    },
+    {
+      "location": "Patna",
+      "risk": "High",
+      "zones": ["Ganga Banks", "Digha", "Mahendru", "Rajendra Nagar"],
+      "lastFlood": "2024"
+    },
+    {
+      "location": "Guwahati",
+      "risk": "High",
+      "zones": ["Brahmaputra Banks", "Dispur", "Jalukbari"],
+      "lastFlood": "2024"
+    },
+    {
+      "location": "Bhubaneswar",
+      "risk": "Medium",
+      "zones": ["Daya River Zone", "Lingaraj", "Khandagiri"],
+      "lastFlood": "2023"
+    },
+    {
+      "location": "Nagpur",
+      "risk": "Low",
+      "zones": ["Nag River Banks", "Hingna"],
+      "lastFlood": "2020"
+    },
+    {
+      "location": "Varanasi",
+      "risk": "High",
+      "zones": ["Ganga Ghats", "Sarnath", "Ramnagar"],
+      "lastFlood": "2023"
+    },
+    {
+      "location": "Kochi",
+      "risk": "High",
+      "zones": ["Vembanad Lake Zone", "Aluva", "Fort Kochi"],
+      "lastFlood": "2021"
+    },
+    {
+      "location": "Chandigarh",
+      "risk": "Low",
+      "zones": ["Sukhna Lake Zone", "Industrial Area"],
+      "lastFlood": "2018"
+    },
+    {
+      "location": "Agra",
+      "risk": "Medium",
+      "zones": ["Yamuna Banks", "Balkeshwar", "Taj Nagri"],
+      "lastFlood": "2023"
+    },
+    {
+      "location": "Indore",
+      "risk": "Low",
+      "zones": ["Khan River Banks", "Ralamandal"],
+      "lastFlood": "2021"
+    }
+  ],
+  "historicalEvents": [
+    { "year": "2024", "location": "Patna & Bihar", "severity": "High", "description": "Ganga breach caused widespread displacement of over 1.2 million people" },
+    { "year": "2024", "location": "Guwahati & Assam", "severity": "High", "description": "Brahmaputra overflow inundated 28 districts; 85 casualties reported" },
+    { "year": "2023", "location": "Delhi", "severity": "High", "description": "Yamuna hit record 208.65m mark, thousands evacuated from flood plains" },
+    { "year": "2023", "location": "Chennai", "severity": "Medium", "description": "Cyclone Michaung triggered heavy flooding across low-lying zones" },
+    { "year": "2023", "location": "Varanasi", "severity": "Medium", "description": "Ganga submerged ghats and riverside areas; 40,000 displaced" },
+    { "year": "2022", "location": "Bengaluru", "severity": "Medium", "description": "Tech hub flooded due to encroachment of lakes; ₹225 crore damage" },
+    { "year": "2022", "location": "Kolkata", "severity": "Medium", "description": "Pre-monsoon waterlogging paralysed eastern and southern zones" },
+    { "year": "2021", "location": "Uttarakhand", "severity": "High", "description": "Flash floods in Chamoli caused glacier burst, severe infrastructure loss" },
+    { "year": "2021", "location": "Kochi & Kerala", "severity": "High", "description": "Post-monsoon flooding continued pattern from 2018 Kerala deluge" },
+    { "year": "2020", "location": "Hyderabad", "severity": "High", "description": "Musi River breached banks; 70+ deaths, ₹5000 crore in losses" },
+    { "year": "2019", "location": "Maharashtra & Karnataka", "severity": "High", "description": "Sangli and Kolhapur devastated; 40 lakh displaced across two states" },
+    { "year": "2018", "location": "Kerala", "severity": "High", "description": "Worst floods in 100 years; 483 lives lost, 5.4 lakh evacuated" }
+  ]
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Flood Awareness Information System - Check flood risk, safety guidelines, and emergency contacts for your area." />
+  <title>Flood Awareness Information System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header>
+    <div class="header-glow"></div>
+    <div class="header-inner">
+      <div class="header-icon">🌊</div>
+      <div class="header-text">
+        <h1>Flood Awareness<br>Information System</h1>
+        <p>India · Risk Intelligence · Emergency Response</p>
+      </div>
+      <div class="alert-badge">
+        <div class="alert-dot"></div>
+        Monsoon Active
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav>
+    <div class="nav-inner">
+      <button class="nav-tab active" data-section="search">
+        <span class="tab-icon">🔍</span> Risk Check
+      </button>
+      <button class="nav-tab" data-section="safety">
+        <span class="tab-icon">🛡️</span> Safety Guide
+      </button>
+      <button class="nav-tab" data-section="contacts">
+        <span class="tab-icon">📞</span> Emergency
+      </button>
+      <button class="nav-tab" data-section="history">
+        <span class="tab-icon">📅</span> History
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== MAIN ===================== -->
+  <main>
+
+    <!-- =========== SECTION: RISK CHECK =========== -->
+    <section id="section-search" class="section active">
+      <div class="section-header">
+        <div class="section-label">Location Intelligence</div>
+        <h2 class="section-title">Check Flood Risk</h2>
+        <p class="section-subtitle">Search any Indian city to instantly view its flood risk level, affected zones, and recent flood history.</p>
+      </div>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <span class="search-icon">🔍</span>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Enter city name — e.g. Delhi, Mumbai, Patna…"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <div class="suggestions" id="suggestions"></div>
+          </div>
+          <button class="search-btn" id="searchBtn">Search</button>
+        </div>
+      </div>
+
+      <!-- Result Card -->
+      <div class="result-card" id="resultCard">
+        <div class="result-header">
+          <div class="result-location" id="resultLocation">—</div>
+          <div class="risk-badge" id="resultRiskBadge">—</div>
+        </div>
+        <div class="result-body">
+          <div class="result-stat">
+            <div class="result-stat-label">Risk Level</div>
+            <div class="result-stat-value" id="resultRiskLevel">—</div>
+            <div class="risk-meter" style="margin-top:12px;padding:0;background:none;border:none;">
+              <div class="risk-bar-track">
+                <div class="risk-bar-fill" id="riskBarFill"></div>
+              </div>
+            </div>
+          </div>
+          <div class="result-stat">
+            <div class="result-stat-label">Affected Zones</div>
+            <div class="zone-tags" id="resultZones"></div>
+          </div>
+          <div class="result-stat">
+            <div class="result-stat-label">Last Major Flood</div>
+            <div class="result-stat-value" id="resultLastFlood">—</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- No Result Message -->
+      <div class="no-result" id="noResult">
+        <div class="no-result-icon">🗺️</div>
+        <h3>Location Not Found</h3>
+        <p>Try searching for: Delhi, Mumbai, Chennai, Kolkata, Patna, Guwahati…</p>
+      </div>
+    </section>
+
+    <!-- =========== SECTION: SAFETY GUIDELINES =========== -->
+    <section id="section-safety" class="section">
+      <div class="section-header">
+        <div class="section-label">Preparedness Protocol</div>
+        <h2 class="section-title">Safety Guidelines</h2>
+        <p class="section-subtitle">Actionable steps to protect yourself and your family before, during, and after a flood event.</p>
+      </div>
+
+      <!-- Safety Phase Tabs -->
+      <div class="safety-tabs">
+        <button class="safety-tab-btn active" data-tab="before">⚠️ Before Flood</button>
+        <button class="safety-tab-btn" data-tab="during">🌊 During Flood</button>
+        <button class="safety-tab-btn" data-tab="after">✅ After Flood</button>
+      </div>
+
+      <!-- Safety Content Panels -->
+      <div class="safety-content active" id="safety-before"></div>
+      <div class="safety-content" id="safety-during"></div>
+      <div class="safety-content" id="safety-after"></div>
+    </section>
+
+    <!-- =========== SECTION: EMERGENCY CONTACTS =========== -->
+    <section id="section-contacts" class="section">
+      <div class="section-header">
+        <div class="section-label">Rapid Response</div>
+        <h2 class="section-title">Emergency Contacts</h2>
+        <p class="section-subtitle">Save these numbers — tap any card to call directly in an emergency.</p>
+      </div>
+
+      <div class="info-box">
+        <strong>📡 In a flood emergency</strong> — Call <strong>112</strong> (unified emergency number) first.
+        Keep your phone charged and share your live location with rescue services.
+        NDRF can be contacted at <strong>0120-2309540</strong> for large-scale disasters.
+      </div>
+
+      <div class="emergency-grid" id="emergencyGrid"></div>
+
+      <div class="info-box">
+        <strong>ℹ️ Additional helplines:</strong>
+        State Disaster Management Authority (SDMA) numbers vary by state — visit your state government website.
+        For mental health support post-flood, contact iCall: <strong>9152987821</strong>.
+      </div>
+    </section>
+
+    <!-- =========== SECTION: HISTORICAL DATA =========== -->
+    <section id="section-history" class="section">
+      <div class="section-header">
+        <div class="section-label">Flood Chronicle</div>
+        <h2 class="section-title">Historical Flood Events</h2>
+        <p class="section-subtitle">Major flood incidents across India — ordered by recency. Severity indicates loss of life and displacement scale.</p>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="stats-row">
+        <div class="stat-block">
+          <div class="stat-block-num" id="statEvents">—</div>
+          <div class="stat-block-label">Events Recorded</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-block-num" id="statHigh">—</div>
+          <div class="stat-block-label">High Severity</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-block-num" id="statYears">—</div>
+          <div class="stat-block-label">Years Covered</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-block-num" id="statStates">—</div>
+          <div class="stat-block-label">States Affected</div>
+        </div>
+      </div>
+
+      <!-- Severity Filters -->
+      <div class="history-filters">
+        <button class="filter-btn active" data-filter="All">All Events</button>
+        <button class="filter-btn severity-High" data-filter="High">🔴 High Severity</button>
+        <button class="filter-btn severity-Medium" data-filter="Medium">🟡 Medium Severity</button>
+      </div>
+
+      <!-- Timeline -->
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <span>🌊 Flood Awareness Information System</span> &nbsp;·&nbsp;
+    Data sourced from NDMA, IMD & State Disaster Authorities &nbsp;·&nbsp;
+    <span>For emergencies call 112</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
